@@ -1,5 +1,6 @@
+<h1 align="center">Neural Network Digit Recognizer</h1>
+
 <p align="center">
-  <b>Neural Network Digit Recognizer</b><br>
   A two-layer neural network written from scratch in NumPy that reads handwritten digits.<br>
   No TensorFlow, no PyTorch: forward pass, backpropagation and gradient descent by hand.
 </p>
